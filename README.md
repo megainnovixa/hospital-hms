@@ -2,7 +2,7 @@
 
 **Complete Hospital Management System for Windows** — OPD counter, pharmacy point-of-sale, and a combined Doctor + Admin console, all running on one shared SQL Server database. Fully offline; the internet is used only for software updates.
 
-By **Hassan Chand** · **Megainnovixa** · Version **13.2.1**
+By **Hassan Chand** · **Megainnovixa** · Version **13.3.0**
 
 ![Pharmacy POS](screenshots/1-Pharmacy-POS.png)
 
@@ -28,7 +28,7 @@ By **Hassan Chand** · **Megainnovixa** · Version **13.2.1**
 ## Download & install
 
 1. Download the installer from the [latest Release](https://github.com/megainnovixa/hospital-hms/releases/latest) (or from the `download` folder in this repo) and verify it against the matching `.sha256` file.
-2. Run `HospitalHMS-Setup-v13.2.1.exe` (administrator). It installs to Program Files with Desktop + Start Menu shortcuts, and can be removed from **Windows Settings → Apps**.
+2. Run `HospitalHMS-Setup-v13.3.0.exe` (administrator). It installs to Program Files with Desktop + Start Menu shortcuts, and can be removed from **Windows Settings → Apps**.
 3. Requirements: Windows 10/11, .NET Framework 4.8, SQL Server 2022 Express. The database setup scripts and a step-by-step setup guide are supplied with the licensed package.
 
 ## Licensing
